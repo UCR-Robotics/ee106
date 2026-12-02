@@ -44,6 +44,9 @@ In VMWare or the container, open up Gazebo using:
   
 In an empty world, start adding cubes to the empty by selecting the cube object and placing them in the empty world.
 Save the world file in the ``ee106_ws/src/ee106f26/worlds`` folder.
+Run your wall following approach from lab 5 on the world you just created.
+
+**Demonstrate to the TA your left wall following approach from Lab 5 in this world you just created**
 
 Connection with the robot and roslaunch
 ----------
@@ -54,7 +57,7 @@ To connect to the robot, you can open an SSH connection terminal,
 
   .. code-block:: bash
 
-    ssh pi@192.168.0.X
+    ssh ubuntu@192.168.0.X
 
 where `X` is the final digits of the robot's IP.
 Since you are connected to the remote shell of the robot, you can navigate in the `~/ee106_ws` folder of its ROS workspace. 
@@ -70,7 +73,7 @@ So, open a terminal in your VMware and execute,
 
   .. code-block:: bash
 
-    scp `path_to_your_script` pi@192.168.0.X:/home/pi/catkin_ws/src/ee106f26/scripts/left_wall_following.py
+    scp `path_to_your_script` ubuntu@192.168.0.X:/home/ubuntu/ee106_ws/src/ee106f26/scripts/left_wall_following.py
 
 Then, on the same terminal follow the above instructions of performing SSH, and obtain access on the TurtleBot4 by a new terminal.
 
