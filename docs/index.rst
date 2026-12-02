@@ -39,4 +39,4 @@ News
 - 11/03/2026: `Lab 4 <lab4.html>`_ is up.
 - 11/10/2026: `Lab 5 <lab5.html>`_ is up.
 - 11/17/2026: `Lab 6 <lab6.html>`_ is up.
-- 11/17/2026: `Lab 7 <lab7.html>`_ is up.
+- 12/02/2026: `Lab 7 <lab7.html>`_ is up.
