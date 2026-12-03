@@ -43,7 +43,7 @@ In VMWare or the container, open up Gazebo using:
     gz sim
   
 In an empty world, start adding cubes to the empty by selecting the cube object and placing them in the empty world.
-Save the world file in the ``ee106_ws/src/ee106f26/worlds`` folder.
+Save the world file in the ``ee106_ws/src/ee106f26/worlds`` folder. Make sure to use the `.sdf` extension when saving the world file.
 Run your wall following approach from lab 5 on the world you just created.
 
 **Demonstrate to the TA your left wall following approach from Lab 5 in this world you just created**
